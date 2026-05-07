@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from database import Base, engine
-from routes import products, orders
+from app.database import Base, engine
+from app.routes import products, orders
 
 Base.metadata.create_all(bind=engine)
 
